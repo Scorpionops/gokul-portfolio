@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Textarea } from "./ui/textarea";
-import { Mail, MapPin, Phone, Send } from "lucide-react";
+import { Mail, Phone, Send } from "lucide-react";
 
 export function Contact() {
   return (
@@ -42,17 +42,7 @@ export function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">Email</p>
-                    <p className="font-medium">hello@example.com</p>
-                  </div>
-                </div>
-
-                <div className="flex items-center gap-4 group">
-                  <div className="w-12 h-12 bg-white/5 border border-white/10 rounded-full flex items-center justify-center group-hover:bg-primary/20 group-hover:text-primary transition-colors">
-                    <MapPin className="h-5 w-5" />
-                  </div>
-                  <div>
-                    <p className="text-sm text-muted-foreground">Location</p>
-                    <p className="font-medium">San Francisco, CA</p>
+                    <p className="font-medium"><a href="mailto:gokulleedshr@gmail.com" className="hover:text-primary transition-colors">gokulleedshr@gmail.com</a></p>
                   </div>
                 </div>
 
@@ -62,7 +52,7 @@ export function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">Phone</p>
-                    <p className="font-medium">+1 (555) 000-0000</p>
+                    <p className="font-medium"><a href="tel:+919655725220" className="hover:text-primary transition-colors">+91 9655725220</a></p>
                   </div>
                 </div>
               </div>

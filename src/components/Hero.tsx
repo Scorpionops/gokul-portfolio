@@ -56,7 +56,7 @@ export function Hero() {
           transition={{ duration: 0.5, delay: 0.1 }}
         >
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter mb-4">
-            Hi, I&apos;m <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-white/50">Alex Developer</span>
+            Hi, I&apos;m <span className="text-transparent bg-clip-text bg-gradient-to-r from-white to-white/50">Gokul Karthikeyan</span>
           </h1>
         </motion.div>
 
@@ -64,16 +64,16 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="h-12 md:h-16 flex items-center justify-center mb-6"
+          className="h-12 md:h-16 flex items-center justify-center mb-4 max-w-3xl mx-auto"
         >
-          <span className="text-xl md:text-2xl text-muted-foreground font-mono">
+          <span className="text-lg md:text-xl text-muted-foreground font-mono text-center">
             <TypeAnimation
               sequence={[
-                "Building premium digital experiences.",
+                "AI Chatbot Developer.",
                 1000,
-                "Crafting scalable web applications.",
+                "System Administrator.",
                 1000,
-                "Designing intuitive user interfaces.",
+                "Executive & Personal Secretary.",
                 1000,
               ]}
               wrapper="span"
@@ -82,6 +82,15 @@ export function Hero() {
             />
           </span>
         </motion.div>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.25 }}
+          className="text-muted-foreground max-w-2xl mx-auto mb-8 text-sm md:text-base"
+        >
+          Building AI Chatbots, Intelligent AI Agents, Cloud Solutions, IT Infrastructure, and Modern Web Applications.
+        </motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}

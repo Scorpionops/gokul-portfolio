@@ -9,36 +9,44 @@ import Link from "next/link";
 
 const projects = [
   {
-    title: "E-Commerce Platform",
-    description: "A full-stack e-commerce solution built with Next.js App Router, Stripe integration, and a headless CMS. Features advanced filtering, cart management, and user authentication.",
-    tags: ["Next.js", "TypeScript", "Tailwind", "Stripe"],
-    github: "https://github.com",
-    live: "https://example.com",
+    title: "Premium Portfolio Website",
+    description: "A premium personal portfolio website built with modern web technologies to showcase professional experience, skills, and projects.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    github: "https://github.com/Scorpionops",
+    live: "#",
     gradient: "from-blue-500/20 to-purple-500/20"
   },
   {
-    title: "Task Management Dashboard",
-    description: "A collaborative task management tool with real-time updates using WebSockets. Includes drag-and-drop kanban boards, task assignments, and progress tracking.",
-    tags: ["React", "Node.js", "Socket.io", "Zustand"],
-    github: "https://github.com",
-    live: "https://example.com",
+    title: "AI Chatbot",
+    description: "Intelligent chatbot application leveraging advanced AI models for natural language processing and automated responses. (Description placeholder)",
+    tags: ["AI", "Prompt Engineering", "Python"],
+    github: "https://github.com/Scorpionops",
+    live: "#",
     gradient: "from-emerald-500/20 to-teal-500/20"
   },
   {
-    title: "AI Content Generator",
-    description: "An AI-powered application that generates blog posts, social media captions, and marketing copy using OpenAI's GPT-4 API. Includes user credits and subscription tiers.",
-    tags: ["Next.js", "OpenAI", "Tailwind CSS", "Supabase"],
-    github: "https://github.com",
-    live: "https://example.com",
+    title: "ARIX Campus",
+    description: "Comprehensive campus management and educational technology solution. (Description placeholder)",
+    tags: ["Web App", "Management System"],
+    github: "https://github.com/Scorpionops",
+    live: "#",
     gradient: "from-orange-500/20 to-red-500/20"
   },
   {
-    title: "Financial Analytics App",
-    description: "A dashboard for visualizing financial data with interactive charts and customizable reporting. Integrates with various banking APIs for real-time transaction sync.",
-    tags: ["React", "D3.js", "Express", "PostgreSQL"],
-    github: "https://github.com",
-    live: "https://example.com",
+    title: "AWS Learning Labs",
+    description: "Cloud computing infrastructure projects demonstrating proficiency with AWS EC2, IAM, S3, and VPC configurations. (Description placeholder)",
+    tags: ["AWS", "Cloud Infrastructure"],
+    github: "https://github.com/Scorpionops",
+    live: "#",
     gradient: "from-pink-500/20 to-rose-500/20"
+  },
+  {
+    title: "Cybersecurity Practice Labs",
+    description: "Security assessment and penetration testing projects utilizing tools like Burp Suite to identify and mitigate vulnerabilities like XSS. (Description placeholder)",
+    tags: ["Cybersecurity", "OWASP", "Burp Suite"],
+    github: "https://github.com/Scorpionops",
+    live: "#",
+    gradient: "from-indigo-500/20 to-cyan-500/20"
   }
 ];
 

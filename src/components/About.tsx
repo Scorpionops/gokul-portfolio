@@ -32,16 +32,15 @@ export function About() {
             viewport={{ once: true }}
             className="space-y-6"
           >
-            <h3 className="text-2xl font-semibold">Passionate Software Engineer</h3>
+            <h3 className="text-2xl font-semibold">AI Chatbot Developer & System Administrator</h3>
             <p className="text-muted-foreground text-lg leading-relaxed">
-              I specialize in building exceptional digital experiences using modern web technologies.
-              My journey began over 5 years ago, and since then, I&apos;ve had the privilege of working
-              with various startups and established agencies.
+              I am an AI Chatbot Developer, System Administrator, and Executive & Personal Secretary with professional experience supporting senior leadership, managing IT infrastructure, and developing modern technology solutions.
             </p>
             <p className="text-muted-foreground text-lg leading-relaxed">
-              Currently, I&apos;m focused on accessible, inclusive products and engineering robust platforms
-              utilizing Next.js, React, and TypeScript. I believe in clean code, intuitive design,
-              and continuous learning.
+              My expertise combines Artificial Intelligence, Agentic AI, MCP, Cloud Computing, System Administration, Executive Operations, and Business Process Management.
+            </p>
+            <p className="text-muted-foreground text-lg leading-relaxed">
+              I enjoy building intelligent AI applications, secure IT systems, cloud-based solutions, and modern web applications while continuously learning emerging technologies.
             </p>
           </motion.div>
 

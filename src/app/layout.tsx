@@ -7,8 +7,24 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 const firaCode = Fira_Code({ subsets: ["latin"], variable: "--font-mono" });
 
 export const metadata: Metadata = {
-  title: "Premium Portfolio",
-  description: "A premium portfolio showcasing modern web development.",
+  title: "Gokul Karthikeyan - AI Chatbot Developer & System Administrator",
+  description: "Portfolio of Gokul Karthikeyan, showcasing expertise in AI Chatbot Development, System Administration, Cloud Solutions, and Modern Web Applications.",
+  openGraph: {
+    title: "Gokul Karthikeyan - Portfolio",
+    description: "Building AI Chatbots, Intelligent AI Agents, Cloud Solutions, IT Infrastructure, and Modern Web Applications.",
+    url: "https://gokulkarthikeyan.com", // Placeholder, will update later if domain known
+    siteName: "Gokul Karthikeyan",
+    images: [
+      {
+        url: "/og-image.jpg", // Placeholder
+        width: 1200,
+        height: 630,
+        alt: "Gokul Karthikeyan - Portfolio",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

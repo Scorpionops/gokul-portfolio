@@ -5,16 +5,28 @@ import { Badge } from "./ui/badge";
 
 const skillCategories = [
   {
-    title: "Frontend",
-    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Redux", "Zustand", "HTML/CSS"]
+    title: "Artificial Intelligence",
+    skills: ["AI Chatbot Development", "Agentic AI", "MCP", "Prompt Engineering", "AI Automation"]
   },
   {
-    title: "Backend",
-    skills: ["Node.js", "Express", "NestJS", "PostgreSQL", "MongoDB", "Prisma", "GraphQL", "REST APIs"]
+    title: "Cloud Computing",
+    skills: ["AWS", "EC2", "IAM", "S3", "VPC"]
   },
   {
-    title: "Tools & DevOps",
-    skills: ["Git", "Docker", "AWS", "Vercel", "GitHub Actions", "Jest", "Cypress", "Figma"]
+    title: "Programming",
+    skills: ["JavaScript", "TypeScript", "Python", "React", "Next.js", "Tailwind CSS"]
+  },
+  {
+    title: "System Administration",
+    skills: ["Windows Server", "Linux", "Active Directory", "VMware", "Networking"]
+  },
+  {
+    title: "Cybersecurity",
+    skills: ["OWASP", "Burp Suite", "XSS", "Authentication Security"]
+  },
+  {
+    title: "Executive Operations",
+    skills: ["Executive & Personal Secretary", "Executive Support", "Calendar Management", "Business Correspondence", "Documentation", "Travel Coordination", "Stakeholder Communication", "Meeting Coordination"]
   }
 ];
 
@@ -30,14 +42,14 @@ export function Skills() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <h2 className="text-3xl md:text-5xl font-bold tracking-tighter mb-4">Technical Arsenal</h2>
+          <h2 className="text-3xl md:text-5xl font-bold tracking-tighter mb-4">Core Competencies</h2>
           <div className="w-20 h-1 bg-primary mx-auto rounded-full mb-6" />
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
-            A comprehensive overview of the technologies, tools, and platforms I leverage to build robust applications.
+            A comprehensive overview of the technologies, disciplines, and skills I leverage to deliver comprehensive solutions.
           </p>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {skillCategories.map((category, idx) => (
             <motion.div
               key={category.title}

@@ -1,6 +1,6 @@
 "use client";
 
-import { Github, Linkedin, Twitter, ArrowUp } from "lucide-react";
+import { Github, Linkedin, ArrowUp } from "lucide-react";
 import Link from "next/link";
 import { Button } from "./ui/button";
 
@@ -23,18 +23,13 @@ export function Footer() {
 
         <div className="flex gap-4">
           <Button variant="ghost" size="icon" asChild className="rounded-full hover:text-primary transition-colors">
-            <Link href="https://github.com" target="_blank" aria-label="GitHub">
+            <Link href="https://github.com/Scorpionops" target="_blank" aria-label="GitHub">
               <Github className="h-5 w-5" />
             </Link>
           </Button>
           <Button variant="ghost" size="icon" asChild className="rounded-full hover:text-primary transition-colors">
-            <Link href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+            <Link href="https://www.linkedin.com/in/gokul-karthikeyan-a21534318" target="_blank" aria-label="LinkedIn">
               <Linkedin className="h-5 w-5" />
-            </Link>
-          </Button>
-          <Button variant="ghost" size="icon" asChild className="rounded-full hover:text-primary transition-colors">
-            <Link href="https://twitter.com" target="_blank" aria-label="Twitter">
-              <Twitter className="h-5 w-5" />
             </Link>
           </Button>
         </div>

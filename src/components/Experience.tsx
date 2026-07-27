@@ -5,22 +5,28 @@ import { Briefcase } from "lucide-react";
 
 const experiences = [
   {
-    role: "Senior Software Engineer",
-    company: "TechNova Solutions",
-    period: "2021 - Present",
-    description: "Led a team of 5 engineers to rebuild the core SaaS platform using Next.js and Tailwind CSS, improving performance by 40%. Implemented microservices architecture with Node.js and Docker."
+    role: "Teaching & Research Assistant (TRA) – Career Development Coordinator",
+    company: "Arifa Institute of Technology",
+    period: "July 2026 - Present",
+    description: "Coordinating career development initiatives, assisting in research, and guiding students in technology and career paths."
   },
   {
-    role: "Frontend Developer",
-    company: "Creative Digital Agency",
-    period: "2019 - 2021",
-    description: "Developed responsive web applications for various high-profile clients. Spearheaded the adoption of React and TypeScript across new projects, reducing runtime errors by 30%."
+    role: "Personal Assistant to Director",
+    company: "ARV Group of Companies",
+    period: "April 2025 - July 2026",
+    description: "Provided comprehensive executive support to the Director, managing scheduling, correspondence, and strategic administrative tasks."
   },
   {
-    role: "Junior Web Developer",
-    company: "StartUp Inc.",
-    period: "2018 - 2019",
-    description: "Assisted in the development of a real-time dashboard using Vue.js and Firebase. Collaborated closely with designers to implement pixel-perfect UI components."
+    role: "Personal Assistant to Managing Director & System Administrator",
+    company: "LEEDS HR SOLUTIONS",
+    period: "June 2024 - February 2025",
+    description: "Managed IT infrastructure and system administration while providing direct executive support to the Managing Director."
+  },
+  {
+    role: "System Administrator",
+    company: "ARV Group of Companies",
+    period: "July 2020 - April 2024",
+    description: "Administered Windows and Linux servers, managed Active Directory, VMware environments, and ensured robust networking and cybersecurity protocols."
   }
 ];
 
